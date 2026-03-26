@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+title: "Constellation: Spectral-Geometry Voice Profiling for Zero-Shot XTTS Synthesis"
+message: "If you use this software, please cite it using the metadata from this file."
+type: software
+license: MIT
+authors:
+  - family-names: Contributors
+    given-names: Constellation
+url: "https://github.com/tanisha2616/Constellation"
+repository-code: "https://github.com/tanisha2616/Constellation"
+version: "0.1.0"
+date-released: "2026-03-25"
